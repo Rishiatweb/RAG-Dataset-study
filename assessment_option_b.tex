@@ -1,0 +1,59 @@
+% Assessment-first LaTeX source for Livo AI SWE Intern Assessment, Option B.
+% Compile with a standard LaTeX engine such as pdflatex on another machine or in Overleaf.
+\documentclass[11pt]{article}
+
+\title{Livo AI SWE Intern Assessment -- Option B}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+Below is a five-question evaluation set built from the provided video transcripts on neural networks and deep learning. I prioritized questions that are concept-heavy, grounded to a narrow transcript span, and useful for testing retrieval quality in a RAG system.
+
+\section*{Question-Answer Pairs}
+\subsection*{Question 1}
+\textbf{Question:} In the handwritten-digit network, what do a neuron's weights and bias control?
+
+\textbf{Answer:} The weights define which input pattern the neuron is sensitive to by determining how much each incoming pixel activation contributes to a weighted sum. The bias shifts the threshold for activation, so the neuron only lights up when the evidence is strong enough. In the example, this lets a neuron prefer patterns like an edge in one region over other pixel arrangements.
+
+\textbf{Source:} 3Blue1Brown - But what is a Neural Network? (V1, around 9:08-11:27)
+
+\subsection*{Question 2}
+\textbf{Question:} What problem does the attention block solve inside a transformer?
+
+\textbf{Answer:} The attention block lets token vectors update one another based on context instead of treating each token in isolation. In the video, this is what helps the model tell that ``model'' means something different in ``machine learning model'' versus ``fashion model.'' It decides which surrounding words are relevant and how they should change each token's meaning.
+
+\textbf{Source:} 3Blue1Brown - Transformers, the tech behind LLMs (V2, around 3:55-4:25)
+
+\subsection*{Question 3}
+\textbf{Question:} According to the CampusX video, why can deep learning be difficult to explain after it makes a prediction?
+
+\textbf{Answer:} The speaker says different layers can move from primitive features to more complex ones, but the full network can still behave like a black box. Once the model says an image is a dog, it may not be able to explain which internal signals led to that decision. That lack of interpretability becomes a real problem when a user asks why the system produced that output.
+
+\textbf{Source:} CampusX - What is Deep Learning? (Hindi) (V3, around 30:00-30:21)
+
+\subsection*{Question 4}
+\textbf{Question:} How does the CodeWithHarry video explain deep learning as function approximation?
+
+\textbf{Answer:} It describes a neural network as a complex function that is fitted to the data so it can also predict new data points. Deep learning is useful when the relationship in the data is too complicated to express directly with a simple hand-written function. Training, in this explanation, means feeding data repeatedly and reducing the error.
+
+\textbf{Source:} CodeWithHarry - All About ML and Deep Learning (Hindi) (V4, around 11:12-12:05)
+
+\subsection*{Question 5}
+\textbf{Question:} How do token embeddings become more context-specific inside a transformer?
+
+\textbf{Answer:} At first, each token vector comes from the embedding matrix and reflects the token itself. As it passes through the network, attention and other blocks let it absorb information from surrounding tokens, so its meaning becomes richer and more specific to the passage. By the end, the vector carries contextual meaning rather than just the meaning of an isolated word.
+
+\textbf{Source:} 3Blue1Brown - Transformers, the tech behind LLMs (V2, around 18:25-19:45)
+
+\section*{Methodology}
+\begin{itemize}
+\item I reviewed the transcript files for all four videos and drafted more candidate questions than I needed before selecting the final five.
+\item I chose questions that test conceptual understanding rather than trivia, and I kept only the ones that could be answered from a narrow timestamped span instead of a broad summary of the whole video.
+\item I spread the final set across V1, V2, and both Hindi videos so the evaluation covers neural-network basics, transformer ideas, and multilingual source material. For the Hindi videos, I translated the key concepts into English before writing the final answers.
+\item I pulled the material using \texttt{youtube-transcript-api}, then reviewed the transcripts as timestamped text and wrote each answer against the relevant source span.
+\item These questions are meant to test whether a RAG system retrieves the right explanatory passage, not just a related one. A wrong retrieval would usually sound relevant at a high level but would not actually answer the specific mechanism or distinction being asked about.
+\end{itemize}
+
+\end{document}

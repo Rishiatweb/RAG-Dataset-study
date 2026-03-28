@@ -1,0 +1,359 @@
+[00:00.00] So in today's video we will talk about what is machine learning and why you should be focusing on machine learning and AI in 2024.
+[00:06.50] In today's date, where everyone says that AI and machine learning will take away the jobs of all the developers who were working hard to make software,
+[00:13.80] my opinion is a little different here.
+[00:15.50] I will say who will take away the jobs, not AI.
+[00:18.00] The person who will learn to learn AI and machine learning tools will take away.
+[00:21.70] Because once a person has learned to learn AI and machine learning tools because once a person learn AI and machine learning tools it will be very easy for him
+[00:26.00] to do those things
+[00:28.00] which a normal software developer
+[00:30.00] does with a lot of hard work
+[00:32.00] and in this way your smart work will be useful
+[00:34.00] that what are you doing
+[00:36.00] what are you learning
+[00:38.00] there was a way to do a task in 10 minutes
+[00:40.00] you made it in an hour
+[00:42.00] you are doing it with that classical approach
+[00:44.00] then the person who is doing approach so that person will replace you
+[00:46.00] who is doing it in 10 minutes
+[00:48.00] and today I will talk about what is machine learning
+[00:50.00] what is AI
+[00:52.00] how you can learn AI and machine learning
+[00:54.00] and we will talk about some modern tools
+[00:56.00] which you should use
+[00:58.00] if you want to focus on machine learning and artificial intelligence
+[01:00.00] in 2024
+[01:02.00] and you want to give a boost to your career
+[01:04.00] and this may sound a little bad but I will say you want to give a boost to your career and it might sound bad but i will say
+[01:06.00] you want to save your career. What is machine learning?
+[01:09.00] Machine learning is a process of training an algorithm on data
+[01:12.00] What does it mean? You have a lot of data
+[01:15.00] Let's say you have 3 billion data points
+[01:18.00] and now you want that you
+[01:21.00] can predict about new data points
+[01:24.00] by looking at 3 billion data points.
+[01:26.04] Now let us say I have data that how fast was the wind
+[01:29.02] I have data that how much was the precipitation, how much was the humidity
+[01:32.04] and what was the temperature that day and I have to predict
+[01:35.04] whether it is going to rain or not.
+[01:38.04] I can do this using machine learning algorithms.
+[01:41.04] How will I do prediction? I will do it
+[01:44.04] by showing that old data to a machine learning algorithm
+[01:46.00] so i will say when the precipitation was this much
+[01:49.00] and humidity was this much and temperature was this much then it rained
+[01:52.00] when the precipitation, humidity and temperature was this much then it didn't rain
+[01:55.00] when i will give a new value that today's precipitation, humidity
+[01:58.00] and temperature is this much then it will tell me
+[02:01.00] that according to this value today it is not going to rain
+[02:04.00] and today it is going to rain, today it is going to rain
+[02:06.00] will it be true? no, it will be a prediction
+[02:09.00] so what machine learning and AI does is predictions
+[02:12.00] I have talked about a very simple prediction
+[02:15.00] but if you take this thing to the next level
+[02:18.00] through deep learning, if you train complex algorithms
+[02:21.00] then it is seen there
+[02:24.00] that by training complex algorithms
+[02:26.00] this process becomes so dangerous
+[02:28.00] that humans also get amazed
+[02:30.00] chart gpt is a classic example of this
+[02:32.00] chart gpt is not a pure machine learning model
+[02:34.00] chart gpt
+[02:36.00] gives you some layer of abstraction
+[02:38.00] on machine learning
+[02:40.00] that means it has some regular rules
+[02:42.00] some checks
+[02:44.00] chart gpt is not just a neural network,
+[02:46.20] let me tell you this too,
+[02:47.40] so on that neural network,
+[02:49.20] a little customization is done,
+[02:50.60] a thing is made,
+[02:52.20] which blows the mind of a common man,
+[02:55.00] if you want to learn machine learning,
+[02:57.00] and want to learn to deploy machine learning models,
+[02:59.60] because in the industry,
+[03:00.80] you are not asked the basics,
+[03:02.40] you will have real world data,
+[03:04.20] and you will be told, give us some work on this data, give us some insights the basics you will have real world data and you will be asked to work on this data
+[03:06.00] and give some insights
+[03:08.00] and make the business profit
+[03:10.00] and in this situation, it is not necessary
+[03:12.00] that you know the machine learning algorithm
+[03:14.00] and this function or not
+[03:16.00] but there it is necessary
+[03:18.00] that how long are you doing the implementation
+[03:20.00] and if you are able to do the implementation well
+[03:22.00] then you will be very successful
+[03:24.00] in that job.
+[03:25.68] Your demand will increase.
+[03:27.04] You will be recognized as a person who can do 10 hours of work in half an hour with the help of AI tools.
+[03:33.64] And with the help of such tools, AI models are deployed.
+[03:36.68] For example, take the example of Amazon SageMaker.
+[03:38.88] You can build, train, test, and deploy machine learning models using Amazon AWS There are many more things of Amazon AWS that you can use to make your workflow fast
+[03:50.72] I was looking at some Amazon courses on Skillbuilder
+[03:53.56] If you don't know what is Skillbuilder, then you should know about Skillbuilder
+[03:56.84] Because there are many free courses there that will teach you about Generative AI
+[04:00.56] We will teach you how to use Amazon AWS tools
+[04:03.92] If you don't have an account on Amazon AWS, then you can always create your own account use Amazon AWS tools if you don't have an account on Amazon AWS
+[04:06.00] you can always create one
+[04:09.00] you get 1 year free
+[04:12.00] at the time of recording this video
+[04:15.00] Amazon AWS gives you a lot of free tier
+[04:18.00] to deploy machines
+[04:21.00] which is actually a lot of help from Amazon
+[04:24.00] I will show you about Amazon AWS skill builder
+[04:25.16] and some other Amazon courses
+[04:28.12] in the computer screen.
+[04:29.44] If you open this webpage,
+[04:31.04] which I have also given in the description,
+[04:32.84] if you see here,
+[04:34.12] then here is a video of machine learning basics,
+[04:37.24] which is a revolutionary video, let me tell you.
+[04:39.60] You guys watch this video,
+[04:40.80] I watched this video completely
+[04:42.36] and it was a game changer
+[04:43.92] because they have to do all this from Amazon AWS
+[04:47.00] and keeping in mind the aspect of Amazon AWS
+[04:51.00] which in my opinion is great
+[04:54.00] because if you are able to do this kind of work
+[04:57.00] then you are the king of modern generative AI
+[05:00.00] you don't just have to know about algorithms
+[05:03.00] you should know how to do these things
+[05:05.50] and if you have learned to use code whisperer
+[05:08.50] you have learned to use SageMaker
+[05:10.50] then with the help of AWS
+[05:13.00] the things you are able to do
+[05:15.50] you will be able to do it faster
+[05:17.50] so if I take you to the skill builder
+[05:20.50] then you can sign up for it
+[05:22.00] and there are a lot of free courses here
+[05:23.50] you can explore them and start taking them.
+[05:26.00] Create an account on Amazon AWS and start working.
+[05:30.00] And in the next 1-2 years, the demand for all these things
+[05:32.00] is going to increase a lot.
+[05:34.00] And as I told you a while ago,
+[05:36.00] that AI will not replace you,
+[05:38.00] you will be replaced by a person who uses AI to conquer,
+[05:43.00] who will be faster than you because he uses AI
+[05:47.00] so guys that's why I will put all these resources in the description for you
+[05:51.00] and you can learn everything by doing it slowly
+[05:54.00] here Amazon has put free courses for you
+[05:57.00] with generative AI
+[05:59.00] how you can use Amazon AWS tools
+[06:02.00] you will get the link in the description
+[06:04.00] you all can access the link in the description
+[06:05.48] All the learning paths
+[06:07.34] PDFs and all this I will give you in the description
+[06:10.52] Now we come back to what is machine learning
+[06:13.80] So by showing the data we can do prediction
+[06:15.80] With the help of machine learning, I just told you this
+[06:18.30] But machine learning is of three types
+[06:20.30] If I talk only about machine learning
+[06:21.80] Supervised, unsupervised and reinforcement learning
+[06:26.00] what happens in supervised learning is that you have some input
+[06:29.08] or multiple output
+[06:32.08] and you have this kind of organized data
+[06:35.08] like I told you, based on precipitation, humidity and temperature
+[06:38.08] we were predicting rain yes or no
+[06:41.08] if I have this kind of data and I have values of new precipitation, humidity and temperature
+[06:44.08] then based on that I can find out whether it will rain or not based on that
+[06:47.00] or if I have some parameters of a person's health parameters
+[06:50.00] let's say his blood pressure, let's say his blood glucose
+[06:53.00] along with that, if I have all these things
+[06:56.00] then I can find out whether he is diabetic or not
+[06:58.00] if I run it with a machine learning algorithm
+[07:01.00] then I can get a very good information about the patient
+[07:04.00] I can get a presumption that he can have diabetes or not
+[07:06.00] and on the basis of that I can do tests etc.
+[07:08.00] so it is being used a lot in medical and health care
+[07:12.00] because generative AI is doing a lot of manual work
+[07:15.00] so what happens in supervised learning
+[07:17.00] that the input you have is
+[07:19.00] output is specified by you that this is the output
+[07:21.00] in unsupervised learning you have data
+[07:24.00] and on that data you have to
+[07:26.00] train an algorithm in such a way
+[07:28.00] that algorithm tells you
+[07:30.00] how this data can be organized
+[07:32.00] for example, I can do clustering
+[07:34.00] I have a lot of data points and I want to
+[07:36.00] find out which of these data points
+[07:38.00] are related to each other
+[07:40.00] and how much are they related, so I can use
+[07:42.00] k-means clustering algorithm
+[07:44.00] or I can use a lot ofans clustering algorithm or I can use many unsupervised algorithms
+[07:47.28] and do clustering and classify a data in some labels
+[07:52.16] and I can generate those labels by myself
+[07:54.16] these things are used a lot in generative AI and NLP
+[07:57.44] once the data comes from neural network
+[08:00.24] so in supervised learning, labeled examples are used
+[08:02.88] and in unsupervised learning, unlabeled examples are used.
+[08:05.70] Another example of unsupervised learning is credit card fraud detection.
+[08:10.00] Which credit card fraud or which transaction can be a fraudulent transaction.
+[08:15.50] Based on which IP is it happening from, where is it happening from, such things will be seen in unsupervised learning.
+[08:21.20] Then after this, there is another category, reinforcement learning.
+[08:24.40] What happens in Reinforcement Learning
+[08:26.00] is that we leave an agent
+[08:28.00] to collect data.
+[08:30.00] So what does he do? The agent does trial and error
+[08:32.00] and on the basis of that trial and error
+[08:34.00] he gets rewards or he gets a penalty
+[08:36.00] and what does he do? He maximizes his rewards.
+[08:39.00] And after that, he only does the work
+[08:41.00] by which his reward is maximized.
+[08:42.00] And he himself knows
+[08:44.00] what work he should do
+[08:45.60] so that my reward is maximized
+[08:47.60] Now what is the overall process of running a machine learning algorithm on a data?
+[08:52.48] What kind of process will you go through if you want to train a model with a machine learning algorithm?
+[08:58.48] The first step is data collection, in this you collect data
+[09:01.60] Now if your data is present in any database, then you will pull the data from there and bring it in the desired format
+[09:06.00] and the second step after data collection
+[09:08.40] is data pre-processing
+[09:09.72] in which you will clean up the data
+[09:11.96] and after cleaning it up
+[09:13.76] we will bring it in such a format
+[09:15.08] such that it can be consumed
+[09:16.56] by a machine learning algorithm
+[09:17.96] after this comes the model selection
+[09:19.28] in which you will select a suitable model
+[09:21.60] or sometimes we use a lot of models
+[09:23.56] and for this packages like
+[09:24.88] scikit-le learn, tensorflow,
+[09:26.00] keras, pytorch, we use all of these
+[09:29.00] then after this we train our model, this process
+[09:32.00] sometimes takes a lot of time, sometimes it takes very less time
+[09:35.00] depending upon which algorithm we are using, how many
+[09:38.00] data points we have and what kind of data points
+[09:41.00] sometimes our data points are such big vectors
+[09:44.00] that even if it is less, it takes a lot of time.
+[09:46.00] After this, we do testing and evaluation
+[09:48.00] in which we test our model
+[09:50.00] and find out how much our model is better
+[09:53.00] and to make it better
+[09:55.00] what can we do
+[09:56.00] we get an accuracy number
+[09:58.00] and if we can maximize the accuracy
+[09:59.00] with any other algorithm
+[10:01.00] then we will do that
+[10:02.00] after this we do predictions
+[10:04.00] and after doing predictions we put the model
+[10:06.00] in production and after that
+[10:08.00] we keep updating the model
+[10:10.00] as we get more data
+[10:12.00] so this process is iterative
+[10:14.00] and it keeps on repeating
+[10:16.00] now we have some common metrics
+[10:18.00] to evaluate machine learning algorithms
+[10:20.00] like we have a metric
+[10:22.00] ROC AOC curve, along with that
+[10:24.00] we have accuracy, precision, recall, F1 score, confusion matrix, mean absolute error, R squared error
+[10:32.00] Once you know what all these are, you will be able to evaluate your model very closely
+[10:37.00] And you will be able to find out which model is suitable for you when you want to put your model in industry or production basics always remain the same
+[10:46.50] but how you are deploying such that your service is not down
+[10:50.50] you don't get downtime at all
+[10:52.50] and you get such a managed environment
+[10:54.50] so that you can retrain your model
+[10:56.50] you can put it in production
+[10:58.50] you are not having any problem
+[11:00.50] and for this, as I told you, you can check out Amazon's tools
+[11:02.50] I will put all the links in the description.
+[11:05.68] Now you will say that you have told basic machine learning, but what is AI, what is deep learning, what is generative AI?
+[11:12.44] Deep learning is to make a neural network that approximates a function.
+[11:17.40] That function is assumed to fit the data given to us.
+[11:21.88] And it will also predict the incoming data points
+[11:25.00] Neural network is a complex function
+[11:28.00] which is impossible to imagine
+[11:32.00] and it can approximate a lot of data points
+[11:35.00] if I say 3x4x7
+[11:37.00] and 1x2x3
+[11:39.00] and 4x4x8
+[11:41.00] then you will understand that it is adding
+[11:43.00] so function is simple x plus y But sometimes the function is so complex
+[11:46.00] That you want to make that function
+[11:48.00] in such a way that
+[11:50.00] it is sitting very accurately and realistically
+[11:52.00] on the data
+[11:54.00] So for this we use deep learning
+[11:56.00] In which we use artificial neural networks
+[11:58.00] Artificial neural networks basically
+[12:00.00] approximate a function
+[12:02.00] We feed data with it again and again
+[12:04.00] And minimize the error this process is called training
+[12:06.40] we have feed forward neural networks
+[12:08.40] we have backward propagation methods
+[12:10.70] then there are different types of neural networks
+[12:12.90] like CNN, convolutional neural network
+[12:15.10] RNN, recurrent neural network
+[12:16.90] along with that there are LSTMs
+[12:18.30] long short term memory neural networks
+[12:20.30] these are made to solve longer sequences and vanishing gradient problems.
+[12:25.00] I had made a video long ago in which I talked about vanishing gradient problem.
+[12:29.00] So you can watch it. I had uploaded those videos of machine learning long ago.
+[12:32.00] So if you are interested, you can watch them again.
+[12:34.00] I have explained it in a very classical way on the board.
+[12:37.00] Then we have auto encoders, GANs, Generative Adversarial Networks.
+[12:42.00] GAN yes, Generative Adversarial Networks. Which was basically a step towards Generative adversarial networks GAN yes which is basically a step towards
+[12:46.00] Generative AI
+[12:48.00] earlier LSTMs were used but since
+[12:50.00] the time of transformers which is again
+[12:52.00] a kind of neural network
+[12:54.00] architecture such that
+[12:56.00] you can train data on NLP
+[12:58.00] very easily so you can use it
+[13:00.00] to arrive at things like chart GPT
+[13:02.00] but again it's not
+[13:04.00] that easy
+[13:05.02] you have to understand the basics
+[13:07.02] and then you have to see what is the architecture of transformer
+[13:10.02] what is transformer, what is attention
+[13:12.02] why it was made, what was the problem in LSTM
+[13:14.02] that we switched to transformers
+[13:16.02] and how a transformer's architecture generates new data
+[13:19.02] by looking at old data
+[13:21.02] how it is encoded in numbers
+[13:23.02] all this textual information in numbers
+[13:25.00] such that it is predicting our next token
+[13:27.00] now it is not that you should know everything
+[13:29.00] that you know mathematics
+[13:31.00] you know loss function
+[13:33.00] you should know the architecture of python
+[13:37.00] no, you should learn
+[13:39.00] you should have information
+[13:41.00] how your neural network is trained
+[13:43.00] and after that your work is very simple
+[13:45.28] use amazon sage maker
+[13:47.08] use amazon tools
+[13:49.00] feed the data
+[13:50.32] there is a thing made for you
+[13:53.00] such that you can send your model in production as soon as possible
+[13:56.60] so you will use it
+[13:58.12] use any new AI tool
+[14:00.08] use those things that are already available
+[14:02.80] instead of reinventing the wheel
+[14:04.56] you will work by yourself
+[14:06.00] so definitely you will be successful in all these things
+[14:08.80] so this was some basics of machine learning, AI and deep learning
+[14:13.18] you want to learn them again
+[14:14.60] I will put the links of Amazon skill builder in the description
+[14:18.06] on which you will learn how to use generative AI and Amazon SageMaker
+[14:22.14] to do the things of generative AI
+[14:24.18] I will give you all that in the description
+[14:26.00] I was watching this video of Amazon
+[14:28.00] and it was really
+[14:30.00] very helpful for me to be honest
+[14:32.00] and go to this page and watch these videos
+[14:34.00] first of all, some basics of
+[14:36.00] machine learning has been talked about
+[14:38.00] and how to use Generative AI
+[14:40.00] and how to use Amazon SageMaker
+[14:42.00] to do all these things
+[14:44.00] is told about it so you can check
+[14:46.00] the resources in the description
+[14:48.00] I hope you liked this video
+[14:50.00] what do you have to say?
+[14:52.00] do you agree with me that AI
+[14:54.00] will not take the job but
+[14:56.00] AI tools will take your job
+[14:58.00] with that said
+[15:00.00] I hope this video was helpful
+[15:02.00] thank you so much for watching this video
+[15:04.00] and I will see you next time

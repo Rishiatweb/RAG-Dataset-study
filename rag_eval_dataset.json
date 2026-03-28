@@ -1,0 +1,53 @@
+{
+  "qa_pairs": [
+    {
+      "id": 1,
+      "question": "In the handwritten-digit network, what role do weights and biases play for a neuron in a hidden layer?",
+      "answer": "The weights specify which input pattern the neuron is looking for by controlling how strongly each incoming activation contributes to its weighted sum. The bias sets how large that weighted sum must be before the neuron becomes active, so it acts like a threshold shift before the sigmoid is applied.",
+      "source": "3Blue1Brown, \"But what is a Neural Network?\" (V1 ~9:08-11:27)"
+    },
+    {
+      "id": 2,
+      "question": "What does the attention mechanism do inside a transformer?",
+      "answer": "Attention lets token vectors influence one another so their meanings can be updated using context. In the video, this is framed as figuring out which words are relevant to updating which other words, such as distinguishing \"model\" in \"machine learning model\" from \"fashion model.\"",
+      "source": "3Blue1Brown, \"Transformers, the tech behind LLMs\" (V2 ~3:55-4:25)"
+    },
+    {
+      "id": 3,
+      "question": "How can a model that only predicts the next token still generate a full passage of text?",
+      "answer": "The model first predicts a probability distribution for what token should come next, then one token is sampled and appended to the text. That expanded text is fed back into the model, and repeating this prediction-and-sampling loop produces a longer passage.",
+      "source": "3Blue1Brown, \"Transformers, the tech behind LLMs\" (V2 ~1:45-2:45)"
+    },
+    {
+      "id": 4,
+      "question": "According to the CampusX video, what is the main difference between machine learning and deep learning?",
+      "answer": "The speaker explains that machine learning often focuses on capturing input-output relationships using statistical techniques. Deep learning does the same broad job through neural-network structures inspired by the human brain, so the key difference is the kind of model structure being used.",
+      "source": "CampusX, \"What is Deep Learning?\" (V3 ~4:17-5:16)"
+    },
+    {
+      "id": 5,
+      "question": "What common idea about representation-building links the neural network in V1 with the transformer in V2?",
+      "answer": "Both videos describe intelligence as emerging from layered transformations that build more useful representations step by step. In V1, pixels can combine into edges, then patterns, then digits; in V2, token embeddings are updated through attention and feed-forward blocks until contextual meaning is baked into the final vectors used for next-token prediction.",
+      "source": "3Blue1Brown, \"But what is a Neural Network?\" (V1 ~5:48-8:21) and 3Blue1Brown, \"Transformers, the tech behind LLMs\" (V2 ~3:37-5:24)"
+    }
+  ],
+  "methodology": {
+    "selection_criteria": [
+      "Chose questions whose answers require conceptual understanding of model behavior, not isolated facts or vocabulary recall.",
+      "Spread coverage across foundational neural networks, transformers, and at least one Hindi-source deep-learning explanation.",
+      "Preferred transcript regions where the speaker explicitly defines a mechanism, distinction, or abstraction pipeline in a self-contained way."
+    ],
+    "extraction_method": [
+      "Fetched transcripts with `youtube-transcript-api`, then reviewed timestamped segments to identify concept-dense passages and preserve source grounding.",
+      "For the Hindi video, used the transcript as retrieved and translated the relevant concepts into clear English before writing the QA pair."
+    ],
+    "what_is_being_tested": [
+      "Whether a RAG system retrieves passages that explain how deep-learning components function, such as weights, biases, attention, and iterative generation.",
+      "Whether the system can distinguish related but different abstractions across videos, including neural-network layering, transformer context-updating, and the ML vs. deep-learning distinction."
+    ],
+    "wrong_retrieval_looks_like": [
+      "A semantically nearby chunk that mentions AI, neural networks, or transformers but does not actually explain the mechanism asked about.",
+      "A chunk from another video that sounds relevant at a high level, yet answers a different question, such as retrieving generic next-token generation text for a question specifically about attention."
+    ]
+  }
+}
